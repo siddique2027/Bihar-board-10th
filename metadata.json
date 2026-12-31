@@ -1,0 +1,6 @@
+{
+  "name": "Bihar Board 2027",
+  "description": "Class 10th Examination Preparation app with offline-first subjects, mock tests, PYQ papers, interactive 3D visual lab, and built-in AI photo solver and commander.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
